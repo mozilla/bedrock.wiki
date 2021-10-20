@@ -43,9 +43,27 @@ Some notes about how things work:
 | P2 | Stability: Selenium 4 upgrade. | | | |
 | P3 | Modernisation: Front-end framework evaluation. | | | |
 
-Issues / milestones for 2022:
+### Issues / milestones for 2022
 
 - Q1 https://github.com/mozilla/bedrock/milestone/30
 - Q2 https://github.com/mozilla/bedrock/milestone/31
 - Q3 https://github.com/mozilla/bedrock/milestone/32
 - Q4 https://github.com/mozilla/bedrock/milestone/33
+
+## 2021
+
+| Priority | Q1 2021 | Q2 2021 | Q3 2021 | Q4 2021 |
+|---|---|---|---|---|
+| P1 | Content publishing: Contentful roadmapping. | Content publishing: Contentful implementation. | Content publishing: Contentful implementation. | Content publishing: Contentful home page launch. |
+| | Product support: Add Mozilla VPN as a new product surface. | | | |
+| P2 | Analytics: Add GA client download ID to stub attribution. | L10n: Enable Smartling vendor pipeline. | Modernisation: Front-end build system replacement. | Technical debt: Server-side geolocation improvements. |
+| P3 | L10n: 100% completion for Fluent migration. | Technical debt: Remove jQuery as a dependency. | | Modernisation: Automatic code formatting (Black, Prettier). |
+| | | | | Technical debt: Remove legacy .lang code. |
+
+### Issues / milestones for 2021
+
+- Contentful project board: https://github.com/mozilla/bedrock/projects/30 
+- Q1 https://github.com/mozilla/bedrock/milestone/26 
+- Q2 https://github.com/mozilla/bedrock/milestone/27 
+- Q3 https://github.com/mozilla/bedrock/milestone/28
+- Q4 https://github.com/mozilla/bedrock/milestone/29
