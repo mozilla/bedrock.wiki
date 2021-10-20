@@ -86,3 +86,21 @@ Some notes about how things work:
 - Q2 https://github.com/mozilla/bedrock/milestone/22 
 - Q3 https://github.com/mozilla/bedrock/milestone/23 
 - Q4 https://github.com/mozilla/bedrock/milestone/24 
+
+## 2019
+
+| Priority | Q3 2020 | Q4 2020 |
+|---|---|---|
+| P1 | L10n: Implement Fluent APIs and document workflows. | L10n: Publish 1st page using new Fluent system. |
+| | Stability / Security: Django 2.2 / Python 3 upgrade. | Stability: Selenium upgrade. |
+| P2 | Experimentation: Implement Convert 3rd party experimentation tool. | Infra / Automation : Move from Jenkins to GitLab for bedrock CI. |
+| P3 | Modernization: Re-evaluate browser support matrix and implement changes. | |
+
+### Issues / milestones for 2019:
+
+- Fluent project board: https://github.com/mozilla/bedrock/projects/21 
+- Convert: https://github.com/mozilla/bedrock/issues/7508 
+- Browser support eval: https://github.com/mozilla/bedrock/issues/7389 
+- Django 2.2: https://github.com/mozilla/bedrock/pull/7196 
+
+(Note: Q1 and Q2 are missing for 2019, since this is when the initial roadmap plan was created. This was also before we used milestones in GitHub).
