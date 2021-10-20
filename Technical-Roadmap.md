@@ -67,3 +67,22 @@ Some notes about how things work:
 - Q2 https://github.com/mozilla/bedrock/milestone/27 
 - Q3 https://github.com/mozilla/bedrock/milestone/28
 - Q4 https://github.com/mozilla/bedrock/milestone/29
+
+## 2020
+
+| Priority | Q1 2020 | Q2 2020 | Q3 2020 | Q4 2020 |
+|---|---|---|---|---|
+| P1 | L10n: Migrate global Fluent L10n files. | L10n: Activate Fluent pipeline. Migrate core Firefox download pages. | | Content publishing: Contentful eval & prototyping. |
+| | | | | Automation: testing service provider eval & cost savings. |
+| P2 | Technical debt: Audit legacy pages for L10n migration / decommission. | Technical debt: Functional test suite updates. | Modernisation: Add JS error reporting to Sentry. | |
+| | SEO: Implement Schema dot org metadata for all locales. | | Technical debt: Create simplified download button helper for Firefox. | |
+| | Analytics: Stub attribution improvements (experimental params, UA string). | | | | |
+| P3 | Technical debt: Remove legacy Sandstone CSS framework, migrate pages to use Protocol. | Technical debt: Remove legacy Pebbles CSS framework, migrate pages to use Protocol. | L10n: Fluent migrations. | L10n: Fluent migrations. |
+| | Technical debt: Refactor FxA macros to Python helpers. | | | |
+
+### Issues / milestones for 2020
+
+- Q1 https://github.com/mozilla/bedrock/milestone/21 
+- Q2 https://github.com/mozilla/bedrock/milestone/22 
+- Q3 https://github.com/mozilla/bedrock/milestone/23 
+- Q4 https://github.com/mozilla/bedrock/milestone/24 
