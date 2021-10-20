@@ -98,7 +98,7 @@ Some notes about how things work:
 | P2 | Experimentation: Implement Convert 3rd party experimentation tool. | Infra / Automation : Move from Jenkins to GitLab for bedrock CI. |
 | P3 | Modernization: Re-evaluate browser support matrix and implement changes. | |
 
-### Issues / milestones:
+### Issues / milestones
 
 - Fluent project board: https://github.com/mozilla/bedrock/projects/21 
 - Convert: https://github.com/mozilla/bedrock/issues/7508 
