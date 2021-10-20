@@ -33,7 +33,7 @@ Some notes about how things work:
 
 - To help schedule work that’s planned, we set quarterly milestones as targets. Sometimes work might span multiple quarters, and that’s OK. But large epics should be broken down into quarterly milestones when possible. 
 - The roadmap is intended to be fluid, so expect things to move around at times. Certain items may have hard dates that are non-negotiable, but others that are not time sensitive can be more flexible and adjusted according to competing priorities and available resources. 
-- The tables below don’t represent every piece of foundational work we do. They are intended as a high-level overview of the larger pieces of work that we want to undertake, so that we can plan for them accordingly.
+- The tables below don’t represent every piece of foundational work we do. They are intended as a high-level overview of the larger or high impact pieces of work that we want to undertake, so that we can plan for them accordingly.
 - The quarterly milestones represent a target completion date for items of work. If someone decides to take on an item of work earlier than forecast and finishes it early, then that’s great. 
 
 ## 2022
