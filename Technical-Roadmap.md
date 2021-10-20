@@ -2,11 +2,11 @@
 
 Bedrock’s technical roadmap is a high level overview that maps out planned foundational work for www.mozilla.org. The purpose of the roadmap is to drive technical improvements and new feature development, to help the website better meet organisational needs. It is also a means to surface opportunities for incorporating new tooling to help increase productivity, improve code quality, as well as pay off technical debt so that the website engineering teams can work more efficiently.
 
-## Capabilities
+## Categories
 
-The roadmap is broken down using a list of predefined capabilities and priorities.
+Roadmap work is broken down using a list of predefined categories and priorities.
 
-| Capability | Description |
+| Category | Description |
 | --- | --- |
 | Product support | Website features and capabilities to support launching new products and updates. |
 | Stability / Security | Software upgrades & security fixes. |
