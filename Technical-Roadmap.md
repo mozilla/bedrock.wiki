@@ -10,7 +10,7 @@ The roadmap is broken down using a list of predefined capabilities and prioritie
 | --- | --- |
 | Product support | Website features and capabilities to support launching new products and updates. |
 | Stability / Security | Software upgrades & security fixes. |
-| Modernisation | Adoption of new tools and software to improve code quality, performance, and increase developer productivity. |
+| Modernization | Adoption of new tools and software to improve code quality, performance, and increase developer productivity. |
 | L10n | Improve website L10n capabilities and system workflows. |
 | Infra / Automation | Deployments, automation, testing and overall site reliability. |
 | Content publishing | Adding new systems and improve workflows to facilitate content creation and independent publication to the website. |
@@ -24,7 +24,7 @@ The roadmap is broken down using a list of predefined capabilities and prioritie
 Priority | Examples
 --- | ---
 P1 (must have) | Deadlines, mandates and system stability.
-P2 (should have) | Improvements, new features, modernisation.
+P2 (should have) | Improvements, new features, modernization.
 P3 (nice to have) | Technical debt payoff, code quality improvements.
 
 ## Milestones
@@ -40,10 +40,10 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
-| P1 | Stability / Security: Django 3.2 upgrade. | | Modernisation: Client Hints API | | |
+| P1 | Stability / Security: Django 3.2 upgrade. | | Modernization: Client Hints API | | |
 | | Stability: Firefox v100 bug fixes. | | | |
 | P2 | Stability: Selenium 4 upgrade. | | | |
-| P3 | Modernisation: Front-end framework evaluation. | | | |
+| P3 | Modernization: Front-end framework evaluation. | | | |
 
 ### Issues / milestones for 2022
 
@@ -58,8 +58,8 @@ Some notes about how things work:
 |---|---|---|---|---|
 | P1 | Content publishing: Contentful roadmapping. | Content publishing: Contentful implementation. | Content publishing: Contentful implementation. | Content publishing: Contentful home page launch. |
 | | Product support: Add Mozilla VPN as a new product surface. | | | |
-| P2 | Analytics: Add GA client download ID to stub attribution. | L10n: Enable Smartling vendor pipeline. | Modernisation: Front-end build system replacement. | Technical debt: Server-side geolocation improvements. |
-| P3 | L10n: 100% completion for Fluent migration. | Technical debt: Remove jQuery as a dependency. | | Modernisation: Automatic code formatting (Black, Prettier). |
+| P2 | Analytics: Add GA client download ID to stub attribution. | L10n: Enable Smartling vendor pipeline. | Modernization: Front-end build system replacement. | Technical debt: Server-side geolocation improvements. |
+| P3 | L10n: 100% completion for Fluent migration. | Technical debt: Remove jQuery as a dependency. | | Modernization: Automatic code formatting (Black, Prettier). |
 | | | | | Technical debt: Remove legacy .lang code. |
 
 ### Issues / milestones for 2021
@@ -76,7 +76,7 @@ Some notes about how things work:
 |---|---|---|---|---|
 | P1 | L10n: Migrate global Fluent L10n files. | L10n: Activate Fluent pipeline. Migrate core Firefox download pages. | | Content publishing: Contentful eval & prototyping. |
 | | | | | Automation: testing service provider eval & cost savings. |
-| P2 | Technical debt: Audit legacy pages for L10n migration / decommission. | Technical debt: Functional test suite updates. | Modernisation: Add JS error reporting to Sentry. | |
+| P2 | Technical debt: Audit legacy pages for L10n migration / decommission. | Technical debt: Functional test suite updates. | Modernization: Add JS error reporting to Sentry. | |
 | | SEO: Implement Schema dot org metadata for all locales. | | Technical debt: Create simplified download button helper for Firefox. | |
 | | Analytics: Stub attribution improvements (experimental params, UA string). | | | | |
 | P3 | Technical debt: Remove legacy Sandstone CSS framework, migrate pages to use Protocol. | Technical debt: Remove legacy Pebbles CSS framework, migrate pages to use Protocol. | L10n: Fluent migrations. | L10n: Fluent migrations. |
