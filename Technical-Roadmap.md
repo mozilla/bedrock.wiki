@@ -24,8 +24,8 @@ Roadmap work is broken down using a list of predefined categories and priorities
 Priority | Examples
 --- | ---
 P1 (must have) | Deadlines, mandates and system stability.
-P2 (should have) | Improvements, new features, modernization.
-P3 (nice to have) | Technical debt payoff, code quality improvements.
+P2 (should have) | New features, capabilities, modernization.
+P3 (nice to have) | Technical debt pay-off, code quality improvements.
 
 ## Milestones
 
