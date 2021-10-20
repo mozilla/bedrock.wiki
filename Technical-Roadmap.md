@@ -45,12 +45,12 @@ Some notes about how things work:
 | P2 | Stability: Selenium 4 upgrade. | | | |
 | P3 | Modernization: Front-end framework evaluation. | | | |
 
-### Issues / milestones for 2022
+### Issues / milestones
 
-- Q1 https://github.com/mozilla/bedrock/milestone/30
-- Q2 https://github.com/mozilla/bedrock/milestone/31
-- Q3 https://github.com/mozilla/bedrock/milestone/32
-- Q4 https://github.com/mozilla/bedrock/milestone/33
+- Q1 2022 https://github.com/mozilla/bedrock/milestone/30
+- Q2 2022 https://github.com/mozilla/bedrock/milestone/31
+- Q3 2022 https://github.com/mozilla/bedrock/milestone/32
+- Q4 2022 https://github.com/mozilla/bedrock/milestone/33
 
 ## 2021
 
@@ -62,13 +62,13 @@ Some notes about how things work:
 | P3 | L10n: 100% completion for Fluent migration. | Technical debt: Remove jQuery as a dependency. | | Modernization: Automatic code formatting (Black, Prettier). |
 | | | | | Technical debt: Remove legacy .lang code. |
 
-### Issues / milestones for 2021
+### Issues / milestones
 
 - Contentful project board: https://github.com/mozilla/bedrock/projects/30 
-- Q1 https://github.com/mozilla/bedrock/milestone/26 
-- Q2 https://github.com/mozilla/bedrock/milestone/27 
-- Q3 https://github.com/mozilla/bedrock/milestone/28
-- Q4 https://github.com/mozilla/bedrock/milestone/29
+- Q1 2021 https://github.com/mozilla/bedrock/milestone/26 
+- Q2 2021 https://github.com/mozilla/bedrock/milestone/27 
+- Q3 2021 https://github.com/mozilla/bedrock/milestone/28
+- Q4 2021 https://github.com/mozilla/bedrock/milestone/29
 
 ## 2020
 
@@ -82,12 +82,12 @@ Some notes about how things work:
 | P3 | Technical debt: Remove legacy Sandstone CSS framework, migrate pages to use Protocol. | Technical debt: Remove legacy Pebbles CSS framework, migrate pages to use Protocol. | L10n: Fluent migrations. | L10n: Fluent migrations. |
 | | Technical debt: Refactor FxA macros to Python helpers. | | | |
 
-### Issues / milestones for 2020
+### Issues / milestones
 
-- Q1 https://github.com/mozilla/bedrock/milestone/21 
-- Q2 https://github.com/mozilla/bedrock/milestone/22 
-- Q3 https://github.com/mozilla/bedrock/milestone/23 
-- Q4 https://github.com/mozilla/bedrock/milestone/24 
+- Q1 2020 https://github.com/mozilla/bedrock/milestone/21 
+- Q2 2020 https://github.com/mozilla/bedrock/milestone/22 
+- Q3 2020 https://github.com/mozilla/bedrock/milestone/23 
+- Q4 2020 https://github.com/mozilla/bedrock/milestone/24 
 
 ## 2019
 
@@ -98,7 +98,7 @@ Some notes about how things work:
 | P2 | Experimentation: Implement Convert 3rd party experimentation tool. | Infra / Automation : Move from Jenkins to GitLab for bedrock CI. |
 | P3 | Modernization: Re-evaluate browser support matrix and implement changes. | |
 
-### Issues / milestones for 2019:
+### Issues / milestones:
 
 - Fluent project board: https://github.com/mozilla/bedrock/projects/21 
 - Convert: https://github.com/mozilla/bedrock/issues/7508 
