@@ -1,6 +1,6 @@
 # Introduction
 
-Bedrock’s technical roadmap is a high level overview that maps out planned foundational work for www.mozilla.org. The purpose of the roadmap is to drive technical improvements and new feature development to help the website better meet organisational needs. It is also a means to surface opportunities for incorporating new tooling and technologies to help increase productivity, improve code quality, as well as pay off technical debt so that the website engineering teams can work more efficiently.
+Bedrock’s technical roadmap is a high level overview that maps out planned foundational work for www.mozilla.org. The purpose of the roadmap is to drive technical improvements and new feature development to help the website better meet organisational needs. It is also a means to surface opportunities for incorporating new tooling to help increase productivity, improve code quality, as well as pay off technical debt so that the website engineering teams can work more efficiently.
 
 ## Capabilities
 
