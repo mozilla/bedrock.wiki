@@ -27,7 +27,7 @@ P1 (must have) | Deadlines, mandates and system stability.
 P2 (should have) | Improvements, new features, modernisation.
 P3 (nice to have) | Technical debt payoff, code quality improvements.
 
-## Roadmap Milestones
+## Milestones
 
 Some notes about how things work:
 
