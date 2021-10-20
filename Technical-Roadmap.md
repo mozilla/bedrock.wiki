@@ -2,7 +2,7 @@
 
 Bedrock’s technical roadmap is a high level overview that maps out planned foundational work for www.mozilla.org. The purpose of the roadmap is to drive technical improvements and new feature development to help the website better meet organisational needs. It is also a means to surface opportunities for incorporating new tooling and technologies to help increase productivity, improve code quality, as well as pay off technical debt so that the website engineering teams can work more efficiently.
 
-## Capabilities & Priorities
+## Capabilities
 
 The roadmap is broken down using a list of predefined capabilities and priorities.
 
@@ -18,6 +18,8 @@ The roadmap is broken down using a list of predefined capabilities and prioritie
 | Analytics | Measure the things that matter (accurately). |
 | SEO | Ensuring our content is both crawl-able and well understood by search engines. Fixing SEO bugs in SERPs. |
 | Technical debt | Paying it off. |
+
+## Prioritization
 
 Priority | Examples
 --- | ---
