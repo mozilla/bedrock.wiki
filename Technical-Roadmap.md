@@ -6,18 +6,18 @@ Bedrock’s technical roadmap is a high level overview that maps out planned fou
 
 The roadmap is broken down using a list of predefined capabilities and priorities.
 
-Capability | Description
---- | ---
-Product support | Website features and capabilities to support launching new products and updates.
-Stability / Security | Software upgrades & security fixes.
-Modernisation | Adoption of new tools and software to improve code quality, performance, and increase developer productivity.
-L10n | Improve website L10n capabilities and system workflows.
-Infra / Automation | Deployments, automation, testing and overall site reliability.
-Content publishing | Adding new systems and improve workflows to facilitate content creation and independent publication to the website.
-Experimentation | Improvements to our experimentation software and processes.
-Analytics | Measure the things that matter (accurately).
-SEO | Ensuring our content is both crawl-able and well understood by search engines. Fixing SEO bugs in SERPs.
-Technical debt | Paying it off.
+| Capability | Description |
+| --- | --- |
+| Product support | Website features and capabilities to support launching new products and updates. |
+| Stability / Security | Software upgrades & security fixes. |
+| Modernisation | Adoption of new tools and software to improve code quality, performance, and increase developer productivity. |
+| L10n | Improve website L10n capabilities and system workflows. |
+| Infra / Automation | Deployments, automation, testing and overall site reliability. |
+| Content publishing | Adding new systems and improve workflows to facilitate content creation and independent publication to the website. |
+| Experimentation | Improvements to our experimentation software and processes. |
+| Analytics | Measure the things that matter (accurately). |
+| SEO | Ensuring our content is both crawl-able and well understood by search engines. Fixing SEO bugs in SERPs. |
+| Technical debt | Paying it off. |
 
 Priority | Examples
 --- | ---
@@ -27,7 +27,25 @@ P3 (nice to have) | Technical debt payoff, code quality improvements.
 
 ## Roadmap Milestones
 
-- To help schedule work that’s planned, we use set quarterly milestones. Sometimes work might span multiple quarters, and that’s OK. But large epics should be broken down into quarterly milestones when possible. 
+Some notes about how things work:
+
+- To help schedule work that’s planned, we set quarterly milestones as targets. Sometimes work might span multiple quarters, and that’s OK. But large epics should be broken down into quarterly milestones when possible. 
 - The roadmap is intended to be fluid, so expect things to move around at times. Certain items may have hard dates that are non-negotiable, but others that are not time sensitive can be more flexible and adjusted according to competing priorities and available resources. 
 - The tables below don’t represent every piece of foundational work we do. They are intended as a high-level overview of the larger pieces of work that we want to undertake, so that we can plan for them accordingly.
 - The quarterly milestones represent a target completion date for items of work. If someone decides to take on an item of work earlier than forecast and finishes it early, then that’s great. 
+
+## 2022
+
+| Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
+|---|---|---|---|---|
+| P1 | Stability / Security: Django 3.2 upgrade. | | Modernisation: Client Hints API | | |
+| | Stability: Firefox v100 bug fixes. | | | |
+| P2 | Stability: Selenium 4 upgrade. | | | |
+| P3 | Modernisation: Front-end framework evaluation. | | | |
+
+Issues / milestones for 2022:
+
+- Q1 https://github.com/mozilla/bedrock/milestone/30
+- Q2 https://github.com/mozilla/bedrock/milestone/31
+- Q3 https://github.com/mozilla/bedrock/milestone/32
+- Q4 https://github.com/mozilla/bedrock/milestone/33
