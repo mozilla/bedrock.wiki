@@ -44,6 +44,7 @@ Some notes about how things work:
 | | Stability: Firefox v100 bug fixes. | | | |
 | P2 | Stability: Selenium 4 upgrade. | | | |
 | P3 | Modernization: Front-end framework evaluation. | | | |
+| | Technical debt: Remove legacy FxA Sync flows. | | | |
 
 ### Issues / milestones
 
