@@ -42,7 +42,7 @@ Some notes about how things work:
 |---|---|---|---|---|
 | P1 | Stability / Security: Django 3.2 upgrade. | | Modernization: Client Hints API | | |
 | | Stability: Firefox v100 bug fixes. | | | |
-| P2 | Product support: External / Pocket pages. | | | |
+| P2 | Product support: Pocket migration. | Product support: Pocket migration. | | |
 | | Product support: Careers migration. | | | |
 | P3 | Modernization: Front-end framework evaluation. | | | |
 | | Technical debt: Remove legacy FxA Sync flows. | | | |
