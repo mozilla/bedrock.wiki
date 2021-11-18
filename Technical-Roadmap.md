@@ -9,6 +9,7 @@ Roadmap work is broken down using a list of predefined categories and priorities
 | Category | Description |
 | --- | --- |
 | Product support | Website features and capabilities to support launching new products and updates. |
+| Operational services | Website features that act as operational services to Mozilla. |
 | Stability / Security | Software upgrades & security fixes. |
 | Modernization | Adoption of new tools and software to improve code quality, performance, and increase developer productivity. |
 | L10n | Improve website L10n capabilities and system workflows. |
@@ -43,7 +44,7 @@ Some notes about how things work:
 | P1 | Stability / Security: Django 3.2 upgrade. | | Modernization: Client Hints API | | |
 | | Stability: Firefox v100 bug fixes. | | | |
 | P2 | Product support: Pocket migration. | | | |
-| | Product support: Careers migration. | | | |
+| | Operational services: Careers site migration. | | | |
 | P3 | Modernization: Front-end framework evaluation. | | | |
 | | Technical debt: Remove legacy FxA Sync flows. | | | |
 | | Stability: Selenium 4 upgrade. | | | |
