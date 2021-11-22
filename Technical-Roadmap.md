@@ -16,6 +16,7 @@ Roadmap work is broken down using a list of predefined categories and priorities
 | Infra / Automation | Deployments, automation, testing and overall site reliability. |
 | Content publishing | Adding new systems and improve workflows to facilitate content creation and independent publication to the website. |
 | Experimentation | Improvements to our experimentation software and processes. |
+| Performance | Improvements to website performance and page load speed |
 | Analytics | Measure the things that matter (accurately). |
 | SEO | Ensuring our content is both crawl-able and well understood by search engines. Fixing SEO bugs in SERPs. |
 | Technical debt | Paying it off. |
