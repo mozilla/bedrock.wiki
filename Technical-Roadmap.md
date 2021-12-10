@@ -46,7 +46,7 @@ Some notes about how things work:
 | | Stability: Firefox v100 bug fixes. | | | |
 | P2 | Product support: Pocket migration. | | | |
 | | Operational services: Careers site migration. | | | |
-| P3 | Modernization: Front-end framework evaluation. | | Technical debt: migrate away from Sass @import | |
+| P3 | Modernization: Front-end framework evaluation. | | Technical debt: migrate away from Sass @import statements | |
 | | Technical debt: Remove legacy FxA Sync flows. | | | |
 | | Stability: Selenium 4 upgrade. | | | |
 
