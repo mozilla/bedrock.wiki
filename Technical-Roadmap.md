@@ -42,7 +42,7 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
-| P1 | Stability / Security: Django 3.2 upgrade. | | Modernization: Client Hints API | | |
+| P1 | Stability / Security: Django 3.2 upgrade. | | Modernization: Client Hints API. | | |
 | | Stability: Firefox v100 bug fixes. | | | |
 | P2 | Product support: Pocket migration. | | | |
 | | Operational services: Careers site migration / redesign. | | | |
