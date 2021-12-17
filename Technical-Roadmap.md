@@ -43,13 +43,17 @@ Some notes about how things work:
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
 | P1 | Stability / Security: Django 3.2 upgrade. | | Modernization: Client Hints API. | | |
-| | Stability: Firefox v100 bug fixes. | | | |
+| | Stability + Product support: Firefox v100 bug fixes. | | | |
+| | L10n: Contentful l10n support | | | |
 | P2 | Product support: Pocket migration. | Analytics: GleanJS evaluation. | | |
+| | | Stability / Security: Python 3.9 migration | | |
 | | Operational services: Careers site migration. | | | |
 | | Analytics: VPN affiliate marketing. | | | |
+| | Stability / Security: Python dependency-management standardisation/ | | | |
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
 | | Technical debt: Remove legacy FxA Sync flows. | | | |
 | | Stability: Selenium 4 upgrade. | | | |
+| | | Technical debt: Redundant code removal | | | 
 
 ### Issues / milestones
 
