@@ -51,9 +51,8 @@ Some notes about how things work:
 | | Analytics: VPN affiliate marketing. | | | |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
-| | Technical debt: Remove legacy FxA Sync flows. | | | |
-| | Stability: Selenium 4 upgrade. | | | |
-| | | Technical debt: Redundant code removal | | | 
+| | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | | |
+| | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | |
 
 ### Issues / milestones
 
