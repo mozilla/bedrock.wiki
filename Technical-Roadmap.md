@@ -54,6 +54,7 @@ Some notes about how things work:
 | | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | | |
 | | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | |
 | | | Stability: Move interaction with basket to client side where possible. | | |
+| | | Technical debt: Front-end dependency updates. | | |
 
 ### Issues / milestones
 
