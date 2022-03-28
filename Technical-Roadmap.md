@@ -42,7 +42,7 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
-| P1 | Stability / Security: Django 3.2 upgrade. | Rationalise/scale-back Snippets service | Modernization: Client Hints API. | | |
+| P1 | Stability / Security: Django 3.2 upgrade. | Technical debt: Rationalise/scale-back Snippets service | Modernization: Client Hints API. | | |
 | | Stability + Product support: Firefox v100 bug fixes. | | | |
 | | L10n: Contentful l10n support | | | |
 | P2 | Product support: Pocket migration. | Analytics: GleanJS evaluation. | | |
