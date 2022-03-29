@@ -45,16 +45,16 @@ Some notes about how things work:
 | P1 | Stability / Security: Django 3.2 upgrade. | Technical debt: Rationalise/scale-back Snippets service | Modernization: Client Hints API. | | |
 | | Stability + Product support: Firefox v100 bug fixes. | Product support: Extend and Improve Contentful Integration | | |
 | | L10n: Contentful l10n support | | | |
-| P2 | Product support: Pocket migration. | Analytics: GleanJS evaluation. | | |
+| P2 | Product support: Pocket migration. | Analytics: GleanJS evaluation. | Technical debt: Improve fundraising banner currency handling. | |
 | | | Stability / Security: Python 3.9 migration | | |
 | | Operational services: Careers site migration. | | | |
 | | Analytics: VPN affiliate marketing. | | | |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
-| | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Evaluate Parcel CSS | |
+| | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Evaluate Parcel CSS. | |
 | | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | Stability: Move interaction with basket to client side where possible. | |
 | | | Technical debt: Front-end dependency updates. | | |
-| | | Technical debt: TrafficCop backport updates | | |
+| | | Technical debt: TrafficCop backport updates. | | |
 
 ### Issues / milestones
 
