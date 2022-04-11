@@ -53,7 +53,7 @@ Some notes about how things work:
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
 | | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Evaluate Parcel CSS & Jasmine browser runner. | |
 | | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | Stability: Move interaction with basket to client side where possible. | |
-| | | Technical debt: Front-end dependency updates. | | |
+| | | Technical debt: Front-end dependency updates. | Modernization: Publish common libs as NPM packages. | |
 | | | Technical debt: TrafficCop backport updates. | | |
 
 ### Issues / milestones
