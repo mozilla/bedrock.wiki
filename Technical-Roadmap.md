@@ -50,10 +50,10 @@ Some notes about how things work:
 | | Operational services: Careers site migration. | | | |
 | | Analytics: VPN affiliate marketing. | | | |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
-| P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
+| P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | Modernization: Publish common libs as NPM packages.|
 | | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Evaluate Parcel CSS & Jasmine browser runner. | |
 | | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | |
-| | | Technical debt: Front-end dependency updates. | Modernization: Publish common libs as NPM packages. | |
+| | | Technical debt: Front-end dependency updates. | | |
 | | | Technical debt: TrafficCop backport updates. | | |
 
 ### Issues / milestones
