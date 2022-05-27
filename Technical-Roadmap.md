@@ -46,7 +46,7 @@ Some notes about how things work:
 | | Stability + Product support: Firefox v100 bug fixes. | Product support: Extend and Improve Contentful Integration | | |
 | | L10n: Contentful l10n support | | | |
 | P2 | Product support: Pocket migration. | Analytics: GleanJS evaluation. | Technical debt: Improve fundraising banner currency handling. | Modernization: Reinstate the translation bar back to mozorg. |
-| | | Stability / Security: Python 3.9 migration | Stability: Move interaction with basket to client side where possible. | |
+| | | Stability / Security: Python 3.9 migration | Stability: Move interaction with basket to client side where possible. | Analytics: research mobile attribution. |
 | | Operational services: Careers site migration. | | | |
 | | Analytics: VPN affiliate marketing. | | | |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
