@@ -47,7 +47,7 @@ Some notes about how things work:
 | | L10n: Contentful l10n support | | | |
 | P2 | Product support: Pocket migration. | Analytics: GleanJS evaluation. | Technical debt: Improve fundraising banner currency handling. | Modernization: Reinstate the translation bar back to mozorg. |
 | | | Stability / Security: Python 3.9 migration | Stability: Move interaction with basket to client side where possible. | Analytics: research mobile attribution. |
-| | Operational services: Careers site migration. | | | |
+| | Operational services: Careers site migration. | | | Modernization: Responsive image helpers |
 | | Analytics: VPN affiliate marketing. | | | |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
