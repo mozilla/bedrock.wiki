@@ -50,7 +50,7 @@ Some notes about how things work:
 | | Operational services: Careers site migration. | | Modernization: Reinstate the translation bar back to mozorg. | |
 | | Analytics: VPN affiliate marketing. | | | |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
-| P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | |
+| P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Technical debt: Migrate away from Sass @import statements. | Technical debt: Remove deprecated Protocol components. |
 | | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Evaluate Parcel CSS & Jasmine browser runner. | |
 | | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | Modernization: Publish common libs as NPM packages. | |
 | | | Technical debt: Front-end dependency updates. | | |
