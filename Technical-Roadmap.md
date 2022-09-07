@@ -51,7 +51,7 @@ Some notes about how things work:
 | | Stability / Security: Python dependency-management standardisation/ | | | |
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Modernization: Evaluate Parcel CSS & Jasmine browser runner. | Technical debt: Remove deprecated Protocol components. |
 | | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Publish common libs as NPM packages. | Technical debt: Migrate away from Sass @import statements. |
-| | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | |
+| | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | Security: Tighten up CSP |
 | | | Technical debt: Front-end dependency updates. | | |
 | | | Technical debt: TrafficCop backport updates. | | |
 
