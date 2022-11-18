@@ -48,6 +48,7 @@ Some notes about how things work:
 | | L10n: Translation bar | | | |
 | P3 | Security: Tighten up CSP | | | |
 | | Technical debt: Migrate away from Sass @import statements. | | | |
+| | Technical debt: Simplify image macro logic | | | |
 | | Stability: Front-end dependency bumps | | | |
 
 ### Issues / milestones
