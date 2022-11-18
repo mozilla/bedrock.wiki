@@ -42,7 +42,7 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
-| P1 | Analytics: Transition to 1st party analytics. | | | |
+| P1 | Analytics: Transition to 1st party analytics (plan). | | | |
 | P2 | Content publishing: Contentful CMS as code. | | | |
 | | Privacy: Remove user tokens from newsletter URLs. | | | |
 | | L10n: Translation bar. | | | |
