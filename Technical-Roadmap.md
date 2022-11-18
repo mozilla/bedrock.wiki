@@ -53,7 +53,7 @@ Some notes about how things work:
 ### Issues / milestones
 
 - Q1 2023 https://github.com/mozilla/bedrock/milestone/34
-- Q2 2022 https://github.com/mozilla/bedrock/milestone/35
+- Q2 2023 https://github.com/mozilla/bedrock/milestone/35
 - Q3 2023 https://github.com/mozilla/bedrock/milestone/36
 - Q4 2023 https://github.com/mozilla/bedrock/milestone/37
 
