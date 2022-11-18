@@ -42,14 +42,14 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
-| P1 | Analytics: Transition to 1st party analytics | | | |
-| P2 | Content publishing: Contentful CMS as code | | | |
-| | Privacy: Remove users tokens from newsletter URLs | | | |
-| | L10n: Translation bar | | | |
-| P3 | Security: Tighten up CSP | | | |
+| P1 | Analytics: Transition to 1st party analytics. | | | |
+| P2 | Content publishing: Contentful CMS as code. | | | |
+| | Privacy: Remove users tokens from newsletter URLs. | | | |
+| | L10n: Translation bar. | | | |
+| P3 | Security: Tighten up CSP. | | | |
 | | Technical debt: Migrate away from Sass @import statements. | | | |
-| | Technical debt: Simplify image macro logic | | | |
-| | Stability: Front-end dependency bumps | | | |
+| | Technical debt: Simplify image macro logic. | | | |
+| | Stability: Front-end dependency bumps. | | | |
 
 ### Issues / milestones
 
