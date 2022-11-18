@@ -44,6 +44,7 @@ Some notes about how things work:
 |---|---|---|---|---|
 | P1 | | | | |
 | P2 | Content publishing: Contentful CMS as code | | | |
+| | Privacy: Remove users tokens from newsletter URLs | | | |
 | | L10n: Translation bar | | | |
 | P3 | Security: Tighten up CSP | | | |
 | | Technical debt: Migrate away from Sass @import statements. | | | |
