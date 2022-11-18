@@ -42,6 +42,24 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
+| P1 | | | | |
+| P2 | Content publishing: Contentful CMS as code | | | |
+| | L10n: Translation bar | | | |
+| P3 | Security: Tighten up CSP | | | |
+| | Technical debt: Migrate away from Sass @import statements. | | | |
+| | Stability: Front-end dependency bumps | | | |
+
+### Issues / milestones
+
+- Q1 2023 https://github.com/mozilla/bedrock/milestone/34
+- Q2 2022 https://github.com/mozilla/bedrock/milestone/35
+- Q3 2023 https://github.com/mozilla/bedrock/milestone/36
+- Q4 2023 https://github.com/mozilla/bedrock/milestone/37
+
+## 2022
+
+| Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
+|---|---|---|---|---|
 | P1 | Stability / Security: Django 3.2 upgrade. | Technical debt: Rationalise/scale-back Snippets service | Modernization: Client Hints / UA string reduction issues. | | |
 | | Stability + Product support: Firefox v100 bug fixes. | Product support: Extend and Improve Contentful Integration | | |
 | | L10n: Contentful l10n support | | | |
@@ -50,8 +68,8 @@ Some notes about how things work:
 | | Analytics: VPN affiliate marketing. | | | Modernization: Reinstate the translation bar back to mozorg. |
 | | Stability / Security: Python dependency-management standardisation/ | | | |
 | P3 | Modernization: Front-end framework evaluation. | Technical debt: Improve CSS bundling efficiency. | Modernization: Evaluate Parcel CSS & Jasmine browser runner. | Technical debt: Remove deprecated Protocol components. |
-| | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Publish common libs as NPM packages. | Technical debt: Migrate away from Sass @import statements. |
-| | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | Security: Tighten up CSP |
+| | Technical debt: Remove legacy FxA Sync flows. | Technical debt: Redundant code removal. | Modernization: Publish common libs as NPM packages. | |
+| | Stability: Selenium 4 upgrade. | Technical debt: Specify sameSite property on cookies set by JS. | | |
 | | | Technical debt: Front-end dependency updates. | | |
 | | | Technical debt: TrafficCop backport updates. | | |
 
