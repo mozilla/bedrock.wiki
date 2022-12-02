@@ -44,9 +44,9 @@ Some notes about how things work:
 |---|---|---|---|---|
 | P1 | Analytics: Transition to 1st party analytics (plan). | | | |
 | P2 | Content publishing: Contentful CMS as code. | | | |
+| | Modernization: Migrate from GitLab to GitHub Actions (site map generation) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
 | | Privacy: Remove user tokens from newsletter URLs. | | | |
 | | L10n: Translation bar. | | | |
-| | Technical debt: Migrate from GitLab to GitHub Actions (site map generation) | Technical debt: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
 | P3 | Security: Tighten up CSP. | | | |
 | | Technical debt: Migrate away from Sass @import statements. | | | |
 | | Technical debt: Simplify image macro logic. | | | |
