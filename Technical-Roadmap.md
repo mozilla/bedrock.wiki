@@ -45,6 +45,7 @@ Some notes about how things work:
 | P1 | Analytics: Google Analytics 4 migration. | | | |
 | P2 | Analytics: 1st party analytics (plan). | Analytics: 1st party analytics (implementation). | | |
 | | Analytics: Product attribution (audit) | Analytics: Product attribution (standardize) | | |
+| | Analytics: Stub attribution / GA integration improvements. | | | |
 | | Content publishing: Contentful CMS as code. | | | |
 | P3 | Modernization: Migrate from GitLab to GitHub Actions (site map generation) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
 | | Technical debt: Migrate away from Sass @import statements. | Privacy: Remove user tokens from newsletter URLs. | | |
