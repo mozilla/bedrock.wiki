@@ -42,15 +42,14 @@ Some notes about how things work:
 
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
-| P1 | Analytics: Transition to 1st party analytics (plan). | | | |
-| P2 | Content publishing: Contentful CMS as code. | | | |
-| | Modernization: Migrate from GitLab to GitHub Actions (site map generation) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
-| | Privacy: Remove user tokens from newsletter URLs. | | | |
-| | L10n: Translation bar. | | | |
-| P3 | Security: Tighten up CSP. | | | |
-| | Technical debt: Migrate away from Sass @import statements. | | | |
-| | Technical debt: Simplify image macro logic. | | | |
-| | Stability: Front-end dependency bumps. | | | |
+| P1 | Analytics: Google Analytics 4 migration. | | | |
+| P2 | Analytics: 1st party analytics (plan). | Analytics: 1st party analytics (implementation). | | |
+| | Analytics: Product attribution (audit) | Analytics: Product attribution (standardize) | | |
+| | Content publishing: Contentful CMS as code. | | | |
+| P3 | Modernization: Migrate from GitLab to GitHub Actions (site map generation) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
+| | Technical debt: Migrate away from Sass @import statements. | Privacy: Remove user tokens from newsletter URLs. | | |
+| | Technical debt: Simplify image macro logic. | L10n: Translation bar.  | | |
+| | Stability: Front-end dependency bumps. | Security: Tighten up CSP. | | |
 
 ### Issues / milestones
 
