@@ -47,7 +47,7 @@ Some notes about how things work:
 | | Analytics: Product attribution (audit) | Analytics: Product attribution (standardize) | | |
 | | Analytics: Stub attribution / GA integration improvements. | | | |
 | | Content publishing: Contentful CMS as code. | | | |
-| P3 | Modernization: Migrate from GitLab to GitHub Actions (site map generation) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
+| P3 | Modernization: Migrate from GitLab to GitHub Actions (site map, release notes) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
 | | Technical debt: Migrate away from Sass @import statements. | Privacy: Remove user tokens from newsletter URLs. | | |
 | | Technical debt: Simplify image macro logic. | L10n: Translation bar.  | | |
 | | Stability: Front-end dependency bumps. | Security: Tighten up CSP. | | |
