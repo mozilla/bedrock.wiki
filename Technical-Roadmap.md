@@ -48,9 +48,10 @@ Some notes about how things work:
 | | Analytics: Stub attribution / GA integration improvements. | | | |
 | | Content publishing: Contentful CMS as code. | | | |
 | P3 | Modernization: Migrate from GitLab to GitHub Actions (site map, release notes) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
-| | Technical debt: Migrate away from Sass @import statements. | Privacy: Remove user tokens from newsletter URLs. | | |
-| | Technical debt: Simplify image macro logic. | L10n: Translation bar.  | | |
-| | Stability: Front-end dependency bumps. | Security: Tighten up CSP. | | |
+| | Technical debt: Migrate away from Sass @import statements. | Modernization: Migrate from CircleCI to GitHub Actions | | |
+| | Technical debt: Simplify image macro logic. | Privacy: Remove user tokens from newsletter URLs. | | |
+| | Stability: Front-end dependency bumps. | L10n: Translation bar.  | | |
+| | | Security: Tighten up CSP. | | |
 
 ### Issues / milestones
 
