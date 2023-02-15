@@ -43,8 +43,8 @@ Some notes about how things work:
 | Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
 |---|---|---|---|---|
 | P1 | Analytics: Google Analytics 4 migration. | | | |
-| P2 | Analytics: alternative products evaluation. | | | |
-| | Analytics: Product attribution (audit) | Analytics: Product attribution (standardize) | | |
+| P2 | Analytics: Product attribution (audit) | Analytics: Product attribution (standardize) | | |
+| | Analytics: GA alternatives evaluation. | | | |
 | | Analytics: Stub attribution / GA integration improvements. | | | |
 | | Content publishing: Contentful CMS as code. | | | |
 | P3 | Modernization: Migrate from GitLab to GitHub Actions (site map, release notes, CI) | Modernization: Migrate from GitLab to GitHub Actions (L10n pipeline) | | |
