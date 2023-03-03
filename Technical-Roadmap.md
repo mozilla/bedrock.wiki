@@ -40,7 +40,7 @@ Some notes about how things work:
 
 ## 2023
 
-| Priority | Q1 2022 | Q2 2022 | Q3 2022 | Q4 2022 |
+| Priority | Q1 2023 | Q2 2023 | Q3 2023 | Q4 2023 |
 |---|---|---|---|---|
 | P1 | Analytics: Google Analytics 4 migration. | | | |
 | P2 | Analytics: Product attribution (audit) | Analytics: Product attribution (standardize) | | |
