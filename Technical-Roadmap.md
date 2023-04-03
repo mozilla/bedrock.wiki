@@ -9,7 +9,7 @@ Roadmap work is broken down using a list of predefined categories and priorities
 | Category | Description |
 | --- | --- |
 | Product support | Website features and capabilities to support launching new products and updates. |
-| Operational services | Website features that act as operational services to Mozilla. |
+| Operational services | Website features that act as operational services to Mozilla, such as the careers site. |
 | Stability / Security | Software upgrades & security fixes. |
 | Modernization | Adoption of new tools and software to improve code quality, performance, and increase developer productivity. |
 | L10n | Improve website L10n capabilities and system workflows. |
