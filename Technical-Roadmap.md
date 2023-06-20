@@ -39,6 +39,8 @@ P3 (nice to have) | Technical debt pay-off, code quality improvements.
 
 ## 2023
 
+### Project board
+
 https://github.com/orgs/mozilla/projects/222/views/2
 
 ## 2022
