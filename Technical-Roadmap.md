@@ -37,11 +37,17 @@ P3 (nice to have) | Technical debt pay-off, code quality improvements.
 - The roadmap does not represent every piece of foundational work we do. It is intended as a high-level overview of the larger or high impact pieces of work that we want to undertake, so that we can plan for them accordingly.
 - The start / end dates represent a target completion date for items of work. If someone decides to take on an item of work earlier than forecast and finishes it early, then that’s great. 
 
+## 2024
+
+### Project board
+
+https://github.com/orgs/mozilla/projects/228
+
 ## 2023
 
 ### Project board
 
-https://github.com/orgs/mozilla/projects/222/views/2
+https://github.com/orgs/mozilla/projects/222/
 
 ## 2022
 
