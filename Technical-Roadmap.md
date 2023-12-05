@@ -47,7 +47,7 @@ https://github.com/orgs/mozilla/projects/228
 
 ### Project board
 
-https://github.com/orgs/mozilla/projects/222/
+https://github.com/orgs/mozilla/projects/222/views/7
 
 ## 2022
 
