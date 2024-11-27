@@ -41,7 +41,7 @@ P3 (nice to have) | Technical debt pay-off, code quality improvements.
 
 ### Project board
 
-https://github.com/orgs/mozilla/projects/288
+https://github.com/orgs/mozilla/projects/288/views/1
 
 ## 2024
 
